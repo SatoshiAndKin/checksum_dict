@@ -5,6 +5,7 @@ from typing import Callable, DefaultDict, Optional
 from eth_typing import ChecksumAddress  # type: ignore [import-not-found]
 from mypy_extensions import mypyc_attr
 
+from checksum_dict._typing import AnyAddressOrContract
 from checksum_dict._utils import attempt_checksum
 from checksum_dict.base import ChecksumAddressDict, T, _SeedT
 
@@ -52,7 +53,7 @@ class DefaultChecksumDict(DefaultDict[ChecksumAddress, T], ChecksumAddressDict[T
             for key, value in seed:
                 self[key] = value  # type: ignore [assignment]
 
-    def __missing__(self, key: ChecksumAddress) -> T:
+    def __missing__(self, key: AnyAddressOrContract) -> T:
         # dict.__getitem__ may call this with an unchecked key.
         normalized = attempt_checksum(key)
         if normalized in self:

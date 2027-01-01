@@ -156,7 +156,7 @@ PyObject *CPyDef__utils___attempt_checksum(PyObject *cpy_r_value) {
     if (likely(PyUnicode_Check(cpy_r_value)))
         cpy_r_r1 = cpy_r_value;
     else {
-        CPy_TypeErrorTraceback("checksum_dict/_utils.py", "attempt_checksum", 29, CPyStatic__utils___globals, "str", cpy_r_value);
+        CPy_TypeErrorTraceback("checksum_dict/_utils.py", "attempt_checksum", 24, CPyStatic__utils___globals, "str", cpy_r_value);
         goto CPyL27;
     }
     cpy_r_r2 = CPyDef__utils___checksum_or_raise(cpy_r_r1);
@@ -192,7 +192,7 @@ CPyL5: ;
     if (likely(PyUnicode_Check(cpy_r_r11)))
         cpy_r_r12 = cpy_r_r11;
     else {
-        CPy_TypeErrorTraceback("checksum_dict/_utils.py", "attempt_checksum", 31, CPyStatic__utils___globals, "str", cpy_r_r11);
+        CPy_TypeErrorTraceback("checksum_dict/_utils.py", "attempt_checksum", 26, CPyStatic__utils___globals, "str", cpy_r_r11);
         goto CPyL27;
     }
     cpy_r_r13 = CPyDef__utils___checksum_or_raise(cpy_r_r12);
@@ -225,7 +225,7 @@ CPyL12: ;
     if (likely(PyUnicode_Check(cpy_r_r17)))
         cpy_r_r18 = cpy_r_r17;
     else {
-        CPy_TypeErrorTraceback("checksum_dict/_utils.py", "attempt_checksum", 33, CPyStatic__utils___globals, "str", cpy_r_r17);
+        CPy_TypeErrorTraceback("checksum_dict/_utils.py", "attempt_checksum", 28, CPyStatic__utils___globals, "str", cpy_r_r17);
         goto CPyL27;
     }
     return cpy_r_r18;
@@ -246,7 +246,7 @@ CPyL16: ;
     if (likely(PyUnicode_Check(cpy_r_r23)))
         cpy_r_r24 = cpy_r_r23;
     else {
-        CPy_TypeErrorTraceback("checksum_dict/_utils.py", "attempt_checksum", 35, CPyStatic__utils___globals, "str", cpy_r_r23);
+        CPy_TypeErrorTraceback("checksum_dict/_utils.py", "attempt_checksum", 30, CPyStatic__utils___globals, "str", cpy_r_r23);
         goto CPyL27;
     }
     cpy_r_r25 = CPyDef__utils___checksum_or_raise(cpy_r_r24);
@@ -272,7 +272,7 @@ CPyL22: ;
     if (likely(PyUnicode_Check(cpy_r_r31)))
         cpy_r_r32 = cpy_r_r31;
     else {
-        CPy_TypeErrorTraceback("checksum_dict/_utils.py", "attempt_checksum", 37, CPyStatic__utils___globals, "str", cpy_r_r31);
+        CPy_TypeErrorTraceback("checksum_dict/_utils.py", "attempt_checksum", 32, CPyStatic__utils___globals, "str", cpy_r_r31);
         goto CPyL27;
     }
     cpy_r_r33 = CPyDef__utils___checksum_or_raise(cpy_r_r32);
@@ -375,7 +375,7 @@ PyObject *CPyDef__utils___checksum_or_raise(PyObject *cpy_r_string) {
     if (likely(PyUnicode_Check(cpy_r_r5)))
         cpy_r_r6 = cpy_r_r5;
     else {
-        CPy_TypeErrorTraceback("checksum_dict/_utils.py", "checksum_or_raise", 42, CPyStatic__utils___globals, "str", cpy_r_r5);
+        CPy_TypeErrorTraceback("checksum_dict/_utils.py", "checksum_or_raise", 37, CPyStatic__utils___globals, "str", cpy_r_r5);
         goto CPyL5;
     }
     return cpy_r_r6;
@@ -542,7 +542,7 @@ CPyL3: ;
         cpy_r_r3 = NULL;
     }
     if (cpy_r_r3 != NULL) goto __LL2;
-    CPy_TypeErrorTraceback("checksum_dict/_utils.py", "_type_has_checksum_addr", 48, CPyStatic__utils___globals, "bool or None", cpy_r_r2);
+    CPy_TypeErrorTraceback("checksum_dict/_utils.py", "_type_has_checksum_addr", 43, CPyStatic__utils___globals, "bool or None", cpy_r_r2);
     goto CPyL24;
 __LL2: ;
     cpy_r_has_checksum_addr = cpy_r_r3;
@@ -562,7 +562,7 @@ CPyL6: ;
     if (likely(PyUnicode_Check(cpy_r_r7)))
         cpy_r_r8 = cpy_r_r7;
     else {
-        CPy_TypeErrorTraceback("checksum_dict/_utils.py", "_type_has_checksum_addr", 50, CPyStatic__utils___globals, "str", cpy_r_r7);
+        CPy_TypeErrorTraceback("checksum_dict/_utils.py", "_type_has_checksum_addr", 45, CPyStatic__utils___globals, "str", cpy_r_r7);
         goto CPyL24;
     }
     cpy_r_r9 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.' */
@@ -650,7 +650,7 @@ __LL4: ;
     if (likely(PyUnicode_Check(cpy_r_r14)))
         cpy_r_r15 = cpy_r_r14;
     else {
-        CPy_TypeErrorTraceback("checksum_dict/_utils.py", "_type_has_checksum_addr", 51, CPyStatic__utils___globals, "str", cpy_r_r14);
+        CPy_TypeErrorTraceback("checksum_dict/_utils.py", "_type_has_checksum_addr", 46, CPyStatic__utils___globals, "str", cpy_r_r14);
         goto CPyL26;
     }
     cpy_r_r16 = PySet_Contains(cpy_r_r13, cpy_r_r15);
@@ -787,16 +787,20 @@ char CPyDef__utils_____top_level__(void) {
     PyObject *cpy_r_r23;
     PyObject *cpy_r_r24;
     PyObject *cpy_r_r25;
-    int32_t cpy_r_r26;
-    char cpy_r_r27;
+    PyObject *cpy_r_r26;
+    PyObject *cpy_r_r27;
     PyObject *cpy_r_r28;
     PyObject *cpy_r_r29;
-    PyObject *cpy_r_r30;
-    PyObject *cpy_r_r31;
+    int32_t cpy_r_r30;
+    char cpy_r_r31;
     PyObject *cpy_r_r32;
-    int32_t cpy_r_r33;
-    char cpy_r_r34;
-    char cpy_r_r35;
+    PyObject *cpy_r_r33;
+    PyObject *cpy_r_r34;
+    PyObject *cpy_r_r35;
+    PyObject *cpy_r_r36;
+    int32_t cpy_r_r37;
+    char cpy_r_r38;
+    char cpy_r_r39;
     cpy_r_r0 = CPyModule_builtins;
     cpy_r_r1 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r2 = cpy_r_r0 != cpy_r_r1;
@@ -811,7 +815,7 @@ char CPyDef__utils_____top_level__(void) {
     CPy_INCREF(CPyModule_builtins);
     CPy_DECREF(cpy_r_r4);
 CPyL3: ;
-    cpy_r_r5 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('TYPE_CHECKING', 'Any', 'Final', 'Union') */
+    cpy_r_r5 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('Any', 'Final', 'cast') */
     cpy_r_r6 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'typing' */
     cpy_r_r7 = CPyStatic__utils___globals;
     cpy_r_r8 = CPyImport_ImportFromMany(cpy_r_r6, cpy_r_r5, cpy_r_r5, cpy_r_r7);
@@ -844,42 +848,53 @@ CPyL3: ;
     CPyModule_eth_typing = cpy_r_r22;
     CPy_INCREF(CPyModule_eth_typing);
     CPy_DECREF(cpy_r_r22);
-    cpy_r_r23 = PyDict_New();
-    if (unlikely(cpy_r_r23 == NULL)) {
+    cpy_r_r23 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('Addressed', 'AnyAddressOrContract') */
+    cpy_r_r24 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'checksum_dict._typing' */
+    cpy_r_r25 = CPyStatic__utils___globals;
+    cpy_r_r26 = CPyImport_ImportFromMany(cpy_r_r24, cpy_r_r23, cpy_r_r23, cpy_r_r25);
+    if (unlikely(cpy_r_r26 == NULL)) {
         CPy_AddTraceback("checksum_dict/_utils.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__utils___globals);
         goto CPyL12;
     }
-    CPyStatic__utils____KNOWN_CHECKSUMMED_TYPES = cpy_r_r23;
+    CPyModule_checksum_dict____typing = cpy_r_r26;
+    CPy_INCREF(CPyModule_checksum_dict____typing);
+    CPy_DECREF(cpy_r_r26);
+    cpy_r_r27 = PyDict_New();
+    if (unlikely(cpy_r_r27 == NULL)) {
+        CPy_AddTraceback("checksum_dict/_utils.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__utils___globals);
+        goto CPyL12;
+    }
+    CPyStatic__utils____KNOWN_CHECKSUMMED_TYPES = cpy_r_r27;
     CPy_INCREF(CPyStatic__utils____KNOWN_CHECKSUMMED_TYPES);
-    cpy_r_r24 = CPyStatic__utils___globals;
-    cpy_r_r25 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_KNOWN_CHECKSUMMED_TYPES' */
-    cpy_r_r26 = CPyDict_SetItem(cpy_r_r24, cpy_r_r25, cpy_r_r23);
-    CPy_DECREF(cpy_r_r23);
-    cpy_r_r27 = cpy_r_r26 >= 0;
-    if (unlikely(!cpy_r_r27)) {
+    cpy_r_r28 = CPyStatic__utils___globals;
+    cpy_r_r29 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_KNOWN_CHECKSUMMED_TYPES' */
+    cpy_r_r30 = CPyDict_SetItem(cpy_r_r28, cpy_r_r29, cpy_r_r27);
+    CPy_DECREF(cpy_r_r27);
+    cpy_r_r31 = cpy_r_r30 >= 0;
+    if (unlikely(!cpy_r_r31)) {
         CPy_AddTraceback("checksum_dict/_utils.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__utils___globals);
         goto CPyL12;
     }
-    cpy_r_r28 = CPyModule_cchecksum;
-    cpy_r_r29 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'to_checksum_address' */
-    cpy_r_r30 = CPyObject_GetAttr(cpy_r_r28, cpy_r_r29);
-    if (unlikely(cpy_r_r30 == NULL)) {
+    cpy_r_r32 = CPyModule_cchecksum;
+    cpy_r_r33 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'to_checksum_address' */
+    cpy_r_r34 = CPyObject_GetAttr(cpy_r_r32, cpy_r_r33);
+    if (unlikely(cpy_r_r34 == NULL)) {
         CPy_AddTraceback("checksum_dict/_utils.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__utils___globals);
         goto CPyL12;
     }
-    cpy_r_r31 = CPyStatic__utils___globals;
-    cpy_r_r32 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'to_checksum_address' */
-    cpy_r_r33 = CPyDict_SetItem(cpy_r_r31, cpy_r_r32, cpy_r_r30);
-    CPy_DECREF(cpy_r_r30);
-    cpy_r_r34 = cpy_r_r33 >= 0;
-    if (unlikely(!cpy_r_r34)) {
+    cpy_r_r35 = CPyStatic__utils___globals;
+    cpy_r_r36 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'to_checksum_address' */
+    cpy_r_r37 = CPyDict_SetItem(cpy_r_r35, cpy_r_r36, cpy_r_r34);
+    CPy_DECREF(cpy_r_r34);
+    cpy_r_r38 = cpy_r_r37 >= 0;
+    if (unlikely(!cpy_r_r38)) {
         CPy_AddTraceback("checksum_dict/_utils.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic__utils___globals);
         goto CPyL12;
     }
     return 1;
 CPyL12: ;
-    cpy_r_r35 = 2;
-    return cpy_r_r35;
+    cpy_r_r39 = 2;
+    return cpy_r_r39;
 }
     
     static PyObject *CPyDunder___get__base_____init___3_ChecksumAddressDict_obj(PyObject *self, PyObject *instance, PyObject *owner) {
@@ -1904,13 +1919,13 @@ CPyL13: ;
         __tmp11 = NULL;
         goto __LL12;
     }
-    if (PyBytes_Check(PyTuple_GET_ITEM(cpy_r_r22, 0)))
+    if (PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r22, 0)))
         __tmp11 = PyTuple_GET_ITEM(cpy_r_r22, 0);
     else {
         __tmp11 = NULL;
     }
     if (__tmp11 != NULL) goto __LL13;
-    if (PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r22, 0)))
+    if (PyBytes_Check(PyTuple_GET_ITEM(cpy_r_r22, 0)))
         __tmp11 = PyTuple_GET_ITEM(cpy_r_r22, 0);
     else {
         __tmp11 = NULL;
@@ -1926,18 +1941,18 @@ __LL13: ;
     __tmp11 = cpy_r_r22;
 __LL12: ;
     if (unlikely(__tmp11 == NULL)) {
-        CPy_TypeError("tuple[union[bytes, str, object], object]", cpy_r_r22); cpy_r_r23 = (tuple_T2OO) { NULL, NULL };
+        CPy_TypeError("tuple[union[str, bytes, object], object]", cpy_r_r22); cpy_r_r23 = (tuple_T2OO) { NULL, NULL };
     } else {
         PyObject *__tmp14 = PyTuple_GET_ITEM(cpy_r_r22, 0);
         CPy_INCREF(__tmp14);
         PyObject *__tmp15;
-        if (PyBytes_Check(__tmp14))
+        if (PyUnicode_Check(__tmp14))
             __tmp15 = __tmp14;
         else {
             __tmp15 = NULL;
         }
         if (__tmp15 != NULL) goto __LL16;
-        if (PyUnicode_Check(__tmp14))
+        if (PyBytes_Check(__tmp14))
             __tmp15 = __tmp14;
         else {
             __tmp15 = NULL;
@@ -1945,7 +1960,7 @@ __LL12: ;
         if (__tmp15 != NULL) goto __LL16;
         __tmp15 = __tmp14;
         if (__tmp15 != NULL) goto __LL16;
-        CPy_TypeError("union[bytes, str, object]", __tmp14); 
+        CPy_TypeError("union[str, bytes, object]", __tmp14); 
         __tmp15 = NULL;
 __LL16: ;
         cpy_r_r23.f0 = __tmp15;
@@ -2409,13 +2424,13 @@ CPyL31: ;
                 goto fail;
             }
             PyObject *arg_key;
-            if (PyBytes_Check(obj_key))
+            if (PyUnicode_Check(obj_key))
                 arg_key = obj_key;
             else {
                 arg_key = NULL;
             }
             if (arg_key != NULL) goto __LL20;
-            if (PyUnicode_Check(obj_key))
+            if (PyBytes_Check(obj_key))
                 arg_key = obj_key;
             else {
                 arg_key = NULL;
@@ -2423,7 +2438,7 @@ CPyL31: ;
             if (arg_key != NULL) goto __LL20;
             arg_key = obj_key;
             if (arg_key != NULL) goto __LL20;
-            CPy_TypeError("union[bytes, str, object]", obj_key); 
+            CPy_TypeError("union[str, bytes, object]", obj_key); 
             goto fail;
 __LL20: ;
             PyObject *retval = CPyDef_base_____getitem___3_ChecksumAddressDict_obj_____call__(arg___mypyc_self__, arg_self, arg_key);
@@ -2556,13 +2571,13 @@ CPyL10: ;
                 goto fail;
             }
             PyObject *arg_key;
-            if (PyBytes_Check(obj_key))
+            if (PyUnicode_Check(obj_key))
                 arg_key = obj_key;
             else {
                 arg_key = NULL;
             }
             if (arg_key != NULL) goto __LL21;
-            if (PyUnicode_Check(obj_key))
+            if (PyBytes_Check(obj_key))
                 arg_key = obj_key;
             else {
                 arg_key = NULL;
@@ -2570,7 +2585,7 @@ CPyL10: ;
             if (arg_key != NULL) goto __LL21;
             arg_key = obj_key;
             if (arg_key != NULL) goto __LL21;
-            CPy_TypeError("union[bytes, str, object]", obj_key); 
+            CPy_TypeError("union[str, bytes, object]", obj_key); 
             goto fail;
 __LL21: ;
             PyObject *arg_value = obj_value;
@@ -4094,7 +4109,7 @@ CPyL4: ;
     if (likely(PyDict_Check(cpy_r_seed)))
         cpy_r_r9 = cpy_r_seed;
     else {
-        CPy_TypeErrorTraceback("checksum_dict/default.py", "__init__", 49, CPyStatic_default___globals, "dict", cpy_r_seed);
+        CPy_TypeErrorTraceback("checksum_dict/default.py", "__init__", 50, CPyStatic_default___globals, "dict", cpy_r_seed);
         goto CPyL20;
     }
     cpy_r_r10 = 0;
@@ -4170,13 +4185,13 @@ CPyL15: ;
         __tmp28 = NULL;
         goto __LL29;
     }
-    if (PyBytes_Check(PyTuple_GET_ITEM(cpy_r_r29, 0)))
+    if (PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r29, 0)))
         __tmp28 = PyTuple_GET_ITEM(cpy_r_r29, 0);
     else {
         __tmp28 = NULL;
     }
     if (__tmp28 != NULL) goto __LL30;
-    if (PyUnicode_Check(PyTuple_GET_ITEM(cpy_r_r29, 0)))
+    if (PyBytes_Check(PyTuple_GET_ITEM(cpy_r_r29, 0)))
         __tmp28 = PyTuple_GET_ITEM(cpy_r_r29, 0);
     else {
         __tmp28 = NULL;
@@ -4192,18 +4207,18 @@ __LL30: ;
     __tmp28 = cpy_r_r29;
 __LL29: ;
     if (unlikely(__tmp28 == NULL)) {
-        CPy_TypeError("tuple[union[bytes, str, object], object]", cpy_r_r29); cpy_r_r30 = (tuple_T2OO) { NULL, NULL };
+        CPy_TypeError("tuple[union[str, bytes, object], object]", cpy_r_r29); cpy_r_r30 = (tuple_T2OO) { NULL, NULL };
     } else {
         PyObject *__tmp31 = PyTuple_GET_ITEM(cpy_r_r29, 0);
         CPy_INCREF(__tmp31);
         PyObject *__tmp32;
-        if (PyBytes_Check(__tmp31))
+        if (PyUnicode_Check(__tmp31))
             __tmp32 = __tmp31;
         else {
             __tmp32 = NULL;
         }
         if (__tmp32 != NULL) goto __LL33;
-        if (PyUnicode_Check(__tmp31))
+        if (PyBytes_Check(__tmp31))
             __tmp32 = __tmp31;
         else {
             __tmp32 = NULL;
@@ -4211,7 +4226,7 @@ __LL29: ;
         if (__tmp32 != NULL) goto __LL33;
         __tmp32 = __tmp31;
         if (__tmp32 != NULL) goto __LL33;
-        CPy_TypeError("union[bytes, str, object]", __tmp31); 
+        CPy_TypeError("union[str, bytes, object]", __tmp31); 
         __tmp32 = NULL;
 __LL33: ;
         cpy_r_r30.f0 = __tmp32;
@@ -4471,12 +4486,23 @@ CPyL10: ;
                     goto fail;
                 }
                 PyObject *arg_key;
-                if (likely(PyUnicode_Check(obj_key)))
+                if (PyUnicode_Check(obj_key))
                     arg_key = obj_key;
                 else {
-                    CPy_TypeError("str", obj_key); 
-                    goto fail;
+                    arg_key = NULL;
                 }
+                if (arg_key != NULL) goto __LL37;
+                if (PyBytes_Check(obj_key))
+                    arg_key = obj_key;
+                else {
+                    arg_key = NULL;
+                }
+                if (arg_key != NULL) goto __LL37;
+                arg_key = obj_key;
+                if (arg_key != NULL) goto __LL37;
+                CPy_TypeError("union[str, bytes, object]", obj_key); 
+                goto fail;
+__LL37: ;
                 PyObject *retval = CPyDef_default_____missing___3_DefaultChecksumDict_obj_____call__(arg___mypyc_self__, arg_self, arg_key);
                 return retval;
 fail: ;
@@ -4638,14 +4664,14 @@ char CPyDef_default_____top_level__(void) {
     PyObject *cpy_r_r24;
     PyObject *cpy_r_r25;
     PyObject *cpy_r_r26;
-    char cpy_r_r27;
-    void *cpy_r_r28;
-    void *cpy_r_r29;
-    PyObject **cpy_r_r30;
-    PyObject *cpy_r_r31;
-    PyObject *cpy_r_r32;
-    PyObject *cpy_r_r33;
-    PyObject *cpy_r_r34;
+    PyObject *cpy_r_r27;
+    PyObject *cpy_r_r28;
+    PyObject *cpy_r_r29;
+    PyObject *cpy_r_r30;
+    char cpy_r_r31;
+    void *cpy_r_r32;
+    void *cpy_r_r33;
+    PyObject **cpy_r_r34;
     PyObject *cpy_r_r35;
     PyObject *cpy_r_r36;
     PyObject *cpy_r_r37;
@@ -4656,14 +4682,14 @@ char CPyDef_default_____top_level__(void) {
     PyObject *cpy_r_r42;
     PyObject *cpy_r_r43;
     PyObject *cpy_r_r44;
-    char cpy_r_r45;
-    void *cpy_r_r46;
-    void *cpy_r_r47;
-    PyObject **cpy_r_r48;
-    PyObject *cpy_r_r49;
-    PyObject *cpy_r_r50;
-    PyObject *cpy_r_r51;
-    PyObject *cpy_r_r52;
+    PyObject *cpy_r_r45;
+    PyObject *cpy_r_r46;
+    PyObject *cpy_r_r47;
+    PyObject *cpy_r_r48;
+    char cpy_r_r49;
+    void *cpy_r_r50;
+    void *cpy_r_r51;
+    PyObject **cpy_r_r52;
     PyObject *cpy_r_r53;
     PyObject *cpy_r_r54;
     PyObject *cpy_r_r55;
@@ -4682,20 +4708,20 @@ char CPyDef_default_____top_level__(void) {
     PyObject *cpy_r_r68;
     PyObject *cpy_r_r69;
     PyObject *cpy_r_r70;
-    char cpy_r_r71;
+    PyObject *cpy_r_r71;
     PyObject *cpy_r_r72;
     PyObject *cpy_r_r73;
     PyObject *cpy_r_r74;
-    PyObject **cpy_r_r76;
+    char cpy_r_r75;
+    PyObject *cpy_r_r76;
     PyObject *cpy_r_r77;
     PyObject *cpy_r_r78;
-    PyObject *cpy_r_r79;
-    PyObject *cpy_r_r80;
+    PyObject **cpy_r_r80;
     PyObject *cpy_r_r81;
     PyObject *cpy_r_r82;
     PyObject *cpy_r_r83;
-    int32_t cpy_r_r84;
-    char cpy_r_r85;
+    PyObject *cpy_r_r84;
+    PyObject *cpy_r_r85;
     PyObject *cpy_r_r86;
     PyObject *cpy_r_r87;
     int32_t cpy_r_r88;
@@ -4716,23 +4742,27 @@ char CPyDef_default_____top_level__(void) {
     PyObject *cpy_r_r103;
     int32_t cpy_r_r104;
     char cpy_r_r105;
-    PyObject **cpy_r_r107;
-    PyObject *cpy_r_r108;
-    PyObject *cpy_r_r109;
-    PyObject *cpy_r_r110;
-    PyObject *cpy_r_r111;
+    PyObject *cpy_r_r106;
+    PyObject *cpy_r_r107;
+    int32_t cpy_r_r108;
+    char cpy_r_r109;
+    PyObject **cpy_r_r111;
     PyObject *cpy_r_r112;
-    PyObject **cpy_r_r114;
+    PyObject *cpy_r_r113;
+    PyObject *cpy_r_r114;
     PyObject *cpy_r_r115;
     PyObject *cpy_r_r116;
     PyObject **cpy_r_r118;
     PyObject *cpy_r_r119;
     PyObject *cpy_r_r120;
-    PyObject *cpy_r_r121;
-    int32_t cpy_r_r122;
-    char cpy_r_r123;
+    PyObject **cpy_r_r122;
+    PyObject *cpy_r_r123;
     PyObject *cpy_r_r124;
-    char cpy_r_r125;
+    PyObject *cpy_r_r125;
+    int32_t cpy_r_r126;
+    char cpy_r_r127;
+    PyObject *cpy_r_r128;
+    char cpy_r_r129;
     cpy_r_r0 = CPyModule_builtins;
     cpy_r_r1 = (PyObject *)&_Py_NoneStruct;
     cpy_r_r2 = cpy_r_r0 != cpy_r_r1;
@@ -4741,7 +4771,7 @@ char CPyDef_default_____top_level__(void) {
     cpy_r_r4 = PyImport_Import(cpy_r_r3);
     if (unlikely(cpy_r_r4 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL47;
+        goto CPyL48;
     }
     CPyModule_builtins = cpy_r_r4;
     CPy_INCREF(CPyModule_builtins);
@@ -4753,7 +4783,7 @@ CPyL3: ;
     cpy_r_r8 = CPyImport_ImportFromMany(cpy_r_r6, cpy_r_r5, cpy_r_r5, cpy_r_r7);
     if (unlikely(cpy_r_r8 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL47;
+        goto CPyL48;
     }
     CPyModule_collections = cpy_r_r8;
     CPy_INCREF(CPyModule_collections);
@@ -4764,7 +4794,7 @@ CPyL3: ;
     cpy_r_r12 = CPyImport_ImportFromMany(cpy_r_r10, cpy_r_r9, cpy_r_r9, cpy_r_r11);
     if (unlikely(cpy_r_r12 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL47;
+        goto CPyL48;
     }
     CPyModule_collections___abc = cpy_r_r12;
     CPy_INCREF(CPyModule_collections___abc);
@@ -4775,7 +4805,7 @@ CPyL3: ;
     cpy_r_r16 = CPyImport_ImportFromMany(cpy_r_r14, cpy_r_r13, cpy_r_r13, cpy_r_r15);
     if (unlikely(cpy_r_r16 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL47;
+        goto CPyL48;
     }
     CPyModule_typing = cpy_r_r16;
     CPy_INCREF(CPyModule_typing);
@@ -4786,7 +4816,7 @@ CPyL3: ;
     cpy_r_r20 = CPyImport_ImportFromMany(cpy_r_r18, cpy_r_r17, cpy_r_r17, cpy_r_r19);
     if (unlikely(cpy_r_r20 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL47;
+        goto CPyL48;
     }
     CPyModule_eth_typing = cpy_r_r20;
     CPy_INCREF(CPyModule_eth_typing);
@@ -4797,302 +4827,313 @@ CPyL3: ;
     cpy_r_r24 = CPyImport_ImportFromMany(cpy_r_r22, cpy_r_r21, cpy_r_r21, cpy_r_r23);
     if (unlikely(cpy_r_r24 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL47;
+        goto CPyL48;
     }
     CPyModule_mypy_extensions = cpy_r_r24;
     CPy_INCREF(CPyModule_mypy_extensions);
     CPy_DECREF(cpy_r_r24);
-    cpy_r_r25 = CPyModule_checksum_dict____utils;
-    cpy_r_r26 = (PyObject *)&_Py_NoneStruct;
-    cpy_r_r27 = cpy_r_r25 != cpy_r_r26;
-    if (cpy_r_r27) goto CPyL13;
-    cpy_r_r28 = CPyInitOnly_checksum_dict____utils;
-    cpy_r_r29 = CPyExec_checksum_dict____utils;
-    cpy_r_r30 = (PyObject **)&CPyModule_checksum_dict____utils__internal;
-    cpy_r_r31 = PyImport_GetModuleDict();
-    cpy_r_r32 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'checksum_dict__mypyc' */
-    cpy_r_r33 = CPyDict_GetItem(cpy_r_r31, cpy_r_r32);
-    if (unlikely(cpy_r_r33 == NULL)) {
+    cpy_r_r25 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('AnyAddressOrContract',) */
+    cpy_r_r26 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'checksum_dict._typing' */
+    cpy_r_r27 = CPyStatic_default___globals;
+    cpy_r_r28 = CPyImport_ImportFromMany(cpy_r_r26, cpy_r_r25, cpy_r_r25, cpy_r_r27);
+    if (unlikely(cpy_r_r28 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL47;
+        goto CPyL48;
     }
-    cpy_r_r34 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__file__' */
-    cpy_r_r35 = CPyObject_GetAttr(cpy_r_r33, cpy_r_r34);
-    CPy_DECREF(cpy_r_r33);
-    if (unlikely(cpy_r_r35 == NULL)) {
+    CPyModule_checksum_dict____typing = cpy_r_r28;
+    CPy_INCREF(CPyModule_checksum_dict____typing);
+    CPy_DECREF(cpy_r_r28);
+    cpy_r_r29 = CPyModule_checksum_dict____utils;
+    cpy_r_r30 = (PyObject *)&_Py_NoneStruct;
+    cpy_r_r31 = cpy_r_r29 != cpy_r_r30;
+    if (cpy_r_r31) goto CPyL14;
+    cpy_r_r32 = CPyInitOnly_checksum_dict____utils;
+    cpy_r_r33 = CPyExec_checksum_dict____utils;
+    cpy_r_r34 = (PyObject **)&CPyModule_checksum_dict____utils__internal;
+    cpy_r_r35 = PyImport_GetModuleDict();
+    cpy_r_r36 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'checksum_dict__mypyc' */
+    cpy_r_r37 = CPyDict_GetItem(cpy_r_r35, cpy_r_r36);
+    if (unlikely(cpy_r_r37 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL47;
+        goto CPyL48;
     }
-    cpy_r_r36 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
-    cpy_r_r37 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'checksum_dict._utils' */
-    cpy_r_r38 = CPyImport_ImportNative(cpy_r_r37, cpy_r_r28, cpy_r_r29, cpy_r_r30, cpy_r_r35, cpy_r_r36, 0);
-    CPy_DECREF(cpy_r_r35);
-    if (unlikely(cpy_r_r38 == NULL)) {
+    cpy_r_r38 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__file__' */
+    cpy_r_r39 = CPyObject_GetAttr(cpy_r_r37, cpy_r_r38);
+    CPy_DECREF(cpy_r_r37);
+    if (unlikely(cpy_r_r39 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL47;
+        goto CPyL48;
     }
-    CPyModule_checksum_dict____utils = cpy_r_r38;
-    CPy_INCREF(CPyModule_checksum_dict____utils);
-    CPy_DECREF(cpy_r_r38);
-CPyL13: ;
-    cpy_r_r39 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('attempt_checksum',) */
-    cpy_r_r40 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'checksum_dict._utils' */
-    cpy_r_r41 = CPyStatic_default___globals;
-    cpy_r_r42 = CPyImport_GetNativeAttrs(cpy_r_r40, cpy_r_r39, cpy_r_r39, cpy_r_r41);
+    cpy_r_r40 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
+    cpy_r_r41 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'checksum_dict._utils' */
+    cpy_r_r42 = CPyImport_ImportNative(cpy_r_r41, cpy_r_r32, cpy_r_r33, cpy_r_r34, cpy_r_r39, cpy_r_r40, 0);
+    CPy_DECREF(cpy_r_r39);
     if (unlikely(cpy_r_r42 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL47;
-    } else
         goto CPyL48;
+    }
+    CPyModule_checksum_dict____utils = cpy_r_r42;
+    CPy_INCREF(CPyModule_checksum_dict____utils);
+    CPy_DECREF(cpy_r_r42);
 CPyL14: ;
-    cpy_r_r43 = CPyModule_checksum_dict___base;
-    cpy_r_r44 = (PyObject *)&_Py_NoneStruct;
-    cpy_r_r45 = cpy_r_r43 != cpy_r_r44;
-    if (cpy_r_r45) goto CPyL19;
-    cpy_r_r46 = CPyInitOnly_checksum_dict___base;
-    cpy_r_r47 = CPyExec_checksum_dict___base;
-    cpy_r_r48 = (PyObject **)&CPyModule_checksum_dict___base__internal;
-    cpy_r_r49 = PyImport_GetModuleDict();
-    cpy_r_r50 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'checksum_dict__mypyc' */
-    cpy_r_r51 = CPyDict_GetItem(cpy_r_r49, cpy_r_r50);
-    if (unlikely(cpy_r_r51 == NULL)) {
+    cpy_r_r43 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('attempt_checksum',) */
+    cpy_r_r44 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'checksum_dict._utils' */
+    cpy_r_r45 = CPyStatic_default___globals;
+    cpy_r_r46 = CPyImport_GetNativeAttrs(cpy_r_r44, cpy_r_r43, cpy_r_r43, cpy_r_r45);
+    if (unlikely(cpy_r_r46 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL47;
-    }
-    cpy_r_r52 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__file__' */
-    cpy_r_r53 = CPyObject_GetAttr(cpy_r_r51, cpy_r_r52);
-    CPy_DECREF(cpy_r_r51);
-    if (unlikely(cpy_r_r53 == NULL)) {
-        CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL47;
-    }
-    cpy_r_r54 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
-    cpy_r_r55 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'checksum_dict.base' */
-    cpy_r_r56 = CPyImport_ImportNative(cpy_r_r55, cpy_r_r46, cpy_r_r47, cpy_r_r48, cpy_r_r53, cpy_r_r54, 0);
-    CPy_DECREF(cpy_r_r53);
-    if (unlikely(cpy_r_r56 == NULL)) {
-        CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL47;
-    }
-    CPyModule_checksum_dict___base = cpy_r_r56;
-    CPy_INCREF(CPyModule_checksum_dict___base);
-    CPy_DECREF(cpy_r_r56);
-CPyL19: ;
-    cpy_r_r57 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('ChecksumAddressDict', 'T', '_SeedT') */
-    cpy_r_r58 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'checksum_dict.base' */
-    cpy_r_r59 = CPyStatic_default___globals;
-    cpy_r_r60 = CPyImport_GetNativeAttrs(cpy_r_r58, cpy_r_r57, cpy_r_r57, cpy_r_r59);
-    if (unlikely(cpy_r_r60 == NULL)) {
-        CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL47;
+        goto CPyL48;
     } else
         goto CPyL49;
+CPyL15: ;
+    cpy_r_r47 = CPyModule_checksum_dict___base;
+    cpy_r_r48 = (PyObject *)&_Py_NoneStruct;
+    cpy_r_r49 = cpy_r_r47 != cpy_r_r48;
+    if (cpy_r_r49) goto CPyL20;
+    cpy_r_r50 = CPyInitOnly_checksum_dict___base;
+    cpy_r_r51 = CPyExec_checksum_dict___base;
+    cpy_r_r52 = (PyObject **)&CPyModule_checksum_dict___base__internal;
+    cpy_r_r53 = PyImport_GetModuleDict();
+    cpy_r_r54 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'checksum_dict__mypyc' */
+    cpy_r_r55 = CPyDict_GetItem(cpy_r_r53, cpy_r_r54);
+    if (unlikely(cpy_r_r55 == NULL)) {
+        CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
+        goto CPyL48;
+    }
+    cpy_r_r56 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__file__' */
+    cpy_r_r57 = CPyObject_GetAttr(cpy_r_r55, cpy_r_r56);
+    CPy_DECREF(cpy_r_r55);
+    if (unlikely(cpy_r_r57 == NULL)) {
+        CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
+        goto CPyL48;
+    }
+    cpy_r_r58 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '.cpython-313-x86_64-linux-gnu.so' */
+    cpy_r_r59 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'checksum_dict.base' */
+    cpy_r_r60 = CPyImport_ImportNative(cpy_r_r59, cpy_r_r50, cpy_r_r51, cpy_r_r52, cpy_r_r57, cpy_r_r58, 0);
+    CPy_DECREF(cpy_r_r57);
+    if (unlikely(cpy_r_r60 == NULL)) {
+        CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
+        goto CPyL48;
+    }
+    CPyModule_checksum_dict___base = cpy_r_r60;
+    CPy_INCREF(CPyModule_checksum_dict___base);
+    CPy_DECREF(cpy_r_r60);
 CPyL20: ;
-    cpy_r_r61 = CPyModule_collections;
-    cpy_r_r62 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'defaultdict' */
-    cpy_r_r63 = CPyObject_GetAttr(cpy_r_r61, cpy_r_r62);
-    if (unlikely(cpy_r_r63 == NULL)) {
+    cpy_r_r61 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('ChecksumAddressDict', 'T', '_SeedT') */
+    cpy_r_r62 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'checksum_dict.base' */
+    cpy_r_r63 = CPyStatic_default___globals;
+    cpy_r_r64 = CPyImport_GetNativeAttrs(cpy_r_r62, cpy_r_r61, cpy_r_r61, cpy_r_r63);
+    if (unlikely(cpy_r_r64 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL47;
-    }
-    cpy_r_r64 = CPyModule_checksum_dict___base;
-    cpy_r_r65 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ChecksumAddressDict' */
-    cpy_r_r66 = CPyObject_GetAttr(cpy_r_r64, cpy_r_r65);
-    if (unlikely(cpy_r_r66 == NULL)) {
-        CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
+        goto CPyL48;
+    } else
         goto CPyL50;
-    }
-    cpy_r_r67 = PyTuple_Pack(2, cpy_r_r63, cpy_r_r66);
-    CPy_DECREF(cpy_r_r63);
-    CPy_DECREF(cpy_r_r66);
+CPyL21: ;
+    cpy_r_r65 = CPyModule_collections;
+    cpy_r_r66 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'defaultdict' */
+    cpy_r_r67 = CPyObject_GetAttr(cpy_r_r65, cpy_r_r66);
     if (unlikely(cpy_r_r67 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL47;
+        goto CPyL48;
     }
-    cpy_r_r68 = (PyObject *)&PyType_Type;
-    cpy_r_r69 = CPy_CalculateMetaclass(cpy_r_r68, cpy_r_r67);
-    if (unlikely(cpy_r_r69 == NULL)) {
+    cpy_r_r68 = CPyModule_checksum_dict___base;
+    cpy_r_r69 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'ChecksumAddressDict' */
+    cpy_r_r70 = CPyObject_GetAttr(cpy_r_r68, cpy_r_r69);
+    if (unlikely(cpy_r_r70 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
         goto CPyL51;
     }
-    cpy_r_r70 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__prepare__' */
-    cpy_r_r71 = PyObject_HasAttr(cpy_r_r69, cpy_r_r70);
-    if (!cpy_r_r71) goto CPyL29;
-    cpy_r_r72 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'DefaultChecksumDict' */
-    cpy_r_r73 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__prepare__' */
-    cpy_r_r74 = CPyObject_GetAttr(cpy_r_r69, cpy_r_r73);
-    if (unlikely(cpy_r_r74 == NULL)) {
+    cpy_r_r71 = PyTuple_Pack(2, cpy_r_r67, cpy_r_r70);
+    CPy_DECREF(cpy_r_r67);
+    CPy_DECREF(cpy_r_r70);
+    if (unlikely(cpy_r_r71 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL51;
+        goto CPyL48;
     }
-    PyObject *cpy_r_r75[2] = {cpy_r_r72, cpy_r_r67};
-    cpy_r_r76 = (PyObject **)&cpy_r_r75;
-    cpy_r_r77 = PyObject_Vectorcall(cpy_r_r74, cpy_r_r76, 2, 0);
-    CPy_DECREF(cpy_r_r74);
-    if (unlikely(cpy_r_r77 == NULL)) {
+    cpy_r_r72 = (PyObject *)&PyType_Type;
+    cpy_r_r73 = CPy_CalculateMetaclass(cpy_r_r72, cpy_r_r71);
+    if (unlikely(cpy_r_r73 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL51;
+        goto CPyL52;
     }
-    if (likely(PyDict_Check(cpy_r_r77)))
-        cpy_r_r78 = cpy_r_r77;
-    else {
-        CPy_TypeErrorTraceback("checksum_dict/default.py", "<module>", 13, CPyStatic_default___globals, "dict", cpy_r_r77);
-        goto CPyL51;
-    }
-    cpy_r_r79 = cpy_r_r78;
-    goto CPyL31;
-CPyL29: ;
-    cpy_r_r80 = PyDict_New();
-    if (unlikely(cpy_r_r80 == NULL)) {
+    cpy_r_r74 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__prepare__' */
+    cpy_r_r75 = PyObject_HasAttr(cpy_r_r73, cpy_r_r74);
+    if (!cpy_r_r75) goto CPyL30;
+    cpy_r_r76 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'DefaultChecksumDict' */
+    cpy_r_r77 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__prepare__' */
+    cpy_r_r78 = CPyObject_GetAttr(cpy_r_r73, cpy_r_r77);
+    if (unlikely(cpy_r_r78 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL51;
+        goto CPyL52;
     }
-    cpy_r_r79 = cpy_r_r80;
-CPyL31: ;
-    cpy_r_r81 = PyDict_New();
+    PyObject *cpy_r_r79[2] = {cpy_r_r76, cpy_r_r71};
+    cpy_r_r80 = (PyObject **)&cpy_r_r79;
+    cpy_r_r81 = PyObject_Vectorcall(cpy_r_r78, cpy_r_r80, 2, 0);
+    CPy_DECREF(cpy_r_r78);
     if (unlikely(cpy_r_r81 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
         goto CPyL52;
     }
-    cpy_r_r82 = CPyDef_default_____init___3_DefaultChecksumDict_obj();
-    if (unlikely(cpy_r_r82 == NULL)) {
+    if (likely(PyDict_Check(cpy_r_r81)))
+        cpy_r_r82 = cpy_r_r81;
+    else {
+        CPy_TypeErrorTraceback("checksum_dict/default.py", "<module>", 14, CPyStatic_default___globals, "dict", cpy_r_r81);
+        goto CPyL52;
+    }
+    cpy_r_r83 = cpy_r_r82;
+    goto CPyL32;
+CPyL30: ;
+    cpy_r_r84 = PyDict_New();
+    if (unlikely(cpy_r_r84 == NULL)) {
+        CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
+        goto CPyL52;
+    }
+    cpy_r_r83 = cpy_r_r84;
+CPyL32: ;
+    cpy_r_r85 = PyDict_New();
+    if (unlikely(cpy_r_r85 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
         goto CPyL53;
     }
-    cpy_r_r83 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__init__' */
-    cpy_r_r84 = CPyDict_SetItem(cpy_r_r79, cpy_r_r83, cpy_r_r82);
-    CPy_DECREF_NO_IMM(cpy_r_r82);
-    cpy_r_r85 = cpy_r_r84 >= 0;
-    if (unlikely(!cpy_r_r85)) {
-        CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL53;
-    }
-    cpy_r_r86 = CPyDef_default_____missing___3_DefaultChecksumDict_obj();
+    cpy_r_r86 = CPyDef_default_____init___3_DefaultChecksumDict_obj();
     if (unlikely(cpy_r_r86 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL53;
+        goto CPyL54;
     }
-    cpy_r_r87 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__missing__' */
-    cpy_r_r88 = CPyDict_SetItem(cpy_r_r79, cpy_r_r87, cpy_r_r86);
+    cpy_r_r87 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__init__' */
+    cpy_r_r88 = CPyDict_SetItem(cpy_r_r83, cpy_r_r87, cpy_r_r86);
     CPy_DECREF_NO_IMM(cpy_r_r86);
     cpy_r_r89 = cpy_r_r88 >= 0;
     if (unlikely(!cpy_r_r89)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL53;
+        goto CPyL54;
     }
-    cpy_r_r90 = CPyDef_default____getitem_nochecksum_DefaultChecksumDict_obj();
+    cpy_r_r90 = CPyDef_default_____missing___3_DefaultChecksumDict_obj();
     if (unlikely(cpy_r_r90 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL53;
+        goto CPyL54;
     }
-    cpy_r_r91 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_getitem_nochecksum' */
-    cpy_r_r92 = CPyDict_SetItem(cpy_r_r79, cpy_r_r91, cpy_r_r90);
+    cpy_r_r91 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__missing__' */
+    cpy_r_r92 = CPyDict_SetItem(cpy_r_r83, cpy_r_r91, cpy_r_r90);
     CPy_DECREF_NO_IMM(cpy_r_r90);
     cpy_r_r93 = cpy_r_r92 >= 0;
     if (unlikely(!cpy_r_r93)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL53;
+        goto CPyL54;
     }
-    cpy_r_r94 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'DefaultChecksumDict' */
-    cpy_r_r95 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__annotations__' */
-    cpy_r_r96 = CPyDict_SetItem(cpy_r_r79, cpy_r_r95, cpy_r_r81);
-    CPy_DECREF(cpy_r_r81);
+    cpy_r_r94 = CPyDef_default____getitem_nochecksum_DefaultChecksumDict_obj();
+    if (unlikely(cpy_r_r94 == NULL)) {
+        CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
+        goto CPyL54;
+    }
+    cpy_r_r95 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '_getitem_nochecksum' */
+    cpy_r_r96 = CPyDict_SetItem(cpy_r_r83, cpy_r_r95, cpy_r_r94);
+    CPy_DECREF_NO_IMM(cpy_r_r94);
     cpy_r_r97 = cpy_r_r96 >= 0;
     if (unlikely(!cpy_r_r97)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL52;
+        goto CPyL54;
     }
-    cpy_r_r98 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'mypyc filler docstring' */
-    cpy_r_r99 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__doc__' */
-    cpy_r_r100 = CPyDict_SetItem(cpy_r_r79, cpy_r_r99, cpy_r_r98);
+    cpy_r_r98 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'DefaultChecksumDict' */
+    cpy_r_r99 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__annotations__' */
+    cpy_r_r100 = CPyDict_SetItem(cpy_r_r83, cpy_r_r99, cpy_r_r85);
+    CPy_DECREF(cpy_r_r85);
     cpy_r_r101 = cpy_r_r100 >= 0;
     if (unlikely(!cpy_r_r101)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL52;
+        goto CPyL53;
     }
-    cpy_r_r102 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'checksum_dict.default' */
-    cpy_r_r103 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__module__' */
-    cpy_r_r104 = CPyDict_SetItem(cpy_r_r79, cpy_r_r103, cpy_r_r102);
+    cpy_r_r102 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'mypyc filler docstring' */
+    cpy_r_r103 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__doc__' */
+    cpy_r_r104 = CPyDict_SetItem(cpy_r_r83, cpy_r_r103, cpy_r_r102);
     cpy_r_r105 = cpy_r_r104 >= 0;
     if (unlikely(!cpy_r_r105)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL52;
+        goto CPyL53;
     }
-    PyObject *cpy_r_r106[3] = {cpy_r_r94, cpy_r_r67, cpy_r_r79};
-    cpy_r_r107 = (PyObject **)&cpy_r_r106;
-    cpy_r_r108 = PyObject_Vectorcall(cpy_r_r69, cpy_r_r107, 3, 0);
-    if (unlikely(cpy_r_r108 == NULL)) {
+    cpy_r_r106 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'checksum_dict.default' */
+    cpy_r_r107 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* '__module__' */
+    cpy_r_r108 = CPyDict_SetItem(cpy_r_r83, cpy_r_r107, cpy_r_r106);
+    cpy_r_r109 = cpy_r_r108 >= 0;
+    if (unlikely(!cpy_r_r109)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL52;
+        goto CPyL53;
     }
-    CPy_DECREF(cpy_r_r79);
-    CPy_DECREF(cpy_r_r67);
-    cpy_r_r109 = CPyStatic_default___globals;
-    cpy_r_r110 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'mypyc_attr' */
-    cpy_r_r111 = CPyDict_GetItem(cpy_r_r109, cpy_r_r110);
-    if (unlikely(cpy_r_r111 == NULL)) {
+    PyObject *cpy_r_r110[3] = {cpy_r_r98, cpy_r_r71, cpy_r_r83};
+    cpy_r_r111 = (PyObject **)&cpy_r_r110;
+    cpy_r_r112 = PyObject_Vectorcall(cpy_r_r73, cpy_r_r111, 3, 0);
+    if (unlikely(cpy_r_r112 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL54;
+        goto CPyL53;
     }
-    cpy_r_r112 = 0 ? Py_True : Py_False;
-    PyObject *cpy_r_r113[1] = {cpy_r_r112};
-    cpy_r_r114 = (PyObject **)&cpy_r_r113;
-    cpy_r_r115 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('native_class',) */
-    cpy_r_r116 = PyObject_Vectorcall(cpy_r_r111, cpy_r_r114, 0, cpy_r_r115);
-    CPy_DECREF(cpy_r_r111);
-    if (unlikely(cpy_r_r116 == NULL)) {
+    CPy_DECREF(cpy_r_r83);
+    CPy_DECREF(cpy_r_r71);
+    cpy_r_r113 = CPyStatic_default___globals;
+    cpy_r_r114 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'mypyc_attr' */
+    cpy_r_r115 = CPyDict_GetItem(cpy_r_r113, cpy_r_r114);
+    if (unlikely(cpy_r_r115 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL54;
+        goto CPyL55;
     }
-    PyObject *cpy_r_r117[1] = {cpy_r_r108};
+    cpy_r_r116 = 0 ? Py_True : Py_False;
+    PyObject *cpy_r_r117[1] = {cpy_r_r116};
     cpy_r_r118 = (PyObject **)&cpy_r_r117;
-    cpy_r_r119 = PyObject_Vectorcall(cpy_r_r116, cpy_r_r118, 1, 0);
-    CPy_DECREF(cpy_r_r116);
-    if (unlikely(cpy_r_r119 == NULL)) {
+    cpy_r_r119 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* ('native_class',) */
+    cpy_r_r120 = PyObject_Vectorcall(cpy_r_r115, cpy_r_r118, 0, cpy_r_r119);
+    CPy_DECREF(cpy_r_r115);
+    if (unlikely(cpy_r_r120 == NULL)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL54;
+        goto CPyL55;
     }
-    CPy_DECREF(cpy_r_r108);
-    CPyType_default___DefaultChecksumDict = (PyTypeObject *)cpy_r_r119;
+    PyObject *cpy_r_r121[1] = {cpy_r_r112};
+    cpy_r_r122 = (PyObject **)&cpy_r_r121;
+    cpy_r_r123 = PyObject_Vectorcall(cpy_r_r120, cpy_r_r122, 1, 0);
+    CPy_DECREF(cpy_r_r120);
+    if (unlikely(cpy_r_r123 == NULL)) {
+        CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
+        goto CPyL55;
+    }
+    CPy_DECREF(cpy_r_r112);
+    CPyType_default___DefaultChecksumDict = (PyTypeObject *)cpy_r_r123;
     CPy_INCREF(CPyType_default___DefaultChecksumDict);
-    cpy_r_r120 = CPyStatic_default___globals;
-    cpy_r_r121 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'DefaultChecksumDict' */
-    cpy_r_r122 = PyDict_SetItem(cpy_r_r120, cpy_r_r121, cpy_r_r119);
-    CPy_DECREF(cpy_r_r119);
-    cpy_r_r123 = cpy_r_r122 >= 0;
-    if (unlikely(!cpy_r_r123)) {
+    cpy_r_r124 = CPyStatic_default___globals;
+    cpy_r_r125 = CPyStatics[DIFFCHECK_PLACEHOLDER]; /* 'DefaultChecksumDict' */
+    cpy_r_r126 = PyDict_SetItem(cpy_r_r124, cpy_r_r125, cpy_r_r123);
+    CPy_DECREF(cpy_r_r123);
+    cpy_r_r127 = cpy_r_r126 >= 0;
+    if (unlikely(!cpy_r_r127)) {
         CPy_AddTraceback("checksum_dict/default.py", "<module>", DIFFCHECK_PLACEHOLDER, CPyStatic_default___globals);
-        goto CPyL47;
+        goto CPyL48;
     }
-    cpy_r_r124 = (PyObject *)CPyType_default___DefaultChecksumDict;
+    cpy_r_r128 = (PyObject *)CPyType_default___DefaultChecksumDict;
     return 1;
-CPyL47: ;
-    cpy_r_r125 = 2;
-    return cpy_r_r125;
 CPyL48: ;
-    CPy_DECREF(cpy_r_r42);
-    goto CPyL14;
+    cpy_r_r129 = 2;
+    return cpy_r_r129;
 CPyL49: ;
-    CPy_DECREF(cpy_r_r60);
-    goto CPyL20;
+    CPy_DECREF(cpy_r_r46);
+    goto CPyL15;
 CPyL50: ;
-    CPy_DecRef(cpy_r_r63);
-    goto CPyL47;
+    CPy_DECREF(cpy_r_r64);
+    goto CPyL21;
 CPyL51: ;
     CPy_DecRef(cpy_r_r67);
-    goto CPyL47;
+    goto CPyL48;
 CPyL52: ;
-    CPy_DecRef(cpy_r_r67);
-    CPy_DecRef(cpy_r_r79);
-    goto CPyL47;
+    CPy_DecRef(cpy_r_r71);
+    goto CPyL48;
 CPyL53: ;
-    CPy_DecRef(cpy_r_r67);
-    CPy_DecRef(cpy_r_r79);
-    CPy_DecRef(cpy_r_r81);
-    goto CPyL47;
+    CPy_DecRef(cpy_r_r71);
+    CPy_DecRef(cpy_r_r83);
+    goto CPyL48;
 CPyL54: ;
-    CPy_DecRef(cpy_r_r108);
-    goto CPyL47;
+    CPy_DecRef(cpy_r_r71);
+    CPy_DecRef(cpy_r_r83);
+    CPy_DecRef(cpy_r_r85);
+    goto CPyL48;
+CPyL55: ;
+    CPy_DecRef(cpy_r_r112);
+    goto CPyL48;
 }
             
             int CPyGlobalsInit(void)
@@ -5106,6 +5147,7 @@ CPyL54: ;
                 CPyModule_typing = Py_None;
                 CPyModule_cchecksum = Py_None;
                 CPyModule_eth_typing = Py_None;
+                CPyModule_checksum_dict____typing = Py_None;
                 CPyModule_checksum_dict___base = Py_None;
                 CPyModule_builtins = Py_None;
                 CPyModule_collections___abc = Py_None;
@@ -5122,6 +5164,7 @@ CPyL54: ;
                 CPyModule_typing = Py_None;
                 CPyModule_eth_typing = Py_None;
                 CPyModule_mypy_extensions = Py_None;
+                CPyModule_checksum_dict____typing = Py_None;
                 CPyModule_checksum_dict____utils = Py_None;
                 CPyModule_checksum_dict___base = Py_None;
                 if (CPyStatics_Initialize(CPyStatics, CPyLit_Str, CPyLit_Bytes, CPyLit_Int, CPyLit_Float, CPyLit_Complex, CPyLit_Tuple, CPyLit_FrozenSet) < 0) {
@@ -5135,18 +5178,18 @@ CPyL54: ;
             const char * const CPyLit_Str[] = {
     "\005\003hex\aaddress\023to_checksum_address\nValueError\001\'",
     "\006\034\' is not a valid ETH address\n__module__\001.\bContract\005ERC20\abrownie",
-    "\t\tdank_mids\001y\bbuiltins\rTYPE_CHECKING\003Any\005Final\005Union\006typing\tcchecksum",
-    "\004\027checksum_dict/_utils.py\b<module>\017ChecksumAddress\neth_typing",
-    "\005\030_KNOWN_CHECKSUMMED_TYPES\bIterable\024ChecksumAddressDict(\001)\v__getitem__",
-    "\a\bKeyError\004args\nexceptions\v__setitem__\0020x\017collections.abc\bOptional",
-    "\005\aTypeVar\boverload\nmypyc_attr\017mypy_extensions\rchecksum_dict",
-    "\003\024AnyAddressOrContract\025checksum_dict._typing\024checksum_dict__mypyc",
-    "\003\b__file__ .cpython-313-x86_64-linux-gnu.so\024checksum_dict._utils",
-    "\006\020attempt_checksum\001T\006_SeedT\004dict\v__prepare__\023ChecksumAddressDict",
-    "\004\b__init__\b__repr__\023_getitem_nochecksum\023_setitem_nochecksum",
-    "\004\017__annotations__\026mypyc filler docstring\a__doc__\022checksum_dict.base",
-    "\005\fnative_class\vdefaultdict\v__missing__\017default_factory\vcollections",
-    "\004\bCallable\vDefaultDict\023DefaultChecksumDict\025checksum_dict.default",
+    "\b\tdank_mids\001y\bbuiltins\003Any\005Final\004cast\006typing\tcchecksum",
+    "\005\027checksum_dict/_utils.py\b<module>\017ChecksumAddress\neth_typing\tAddressed",
+    "\003\024AnyAddressOrContract\025checksum_dict._typing\030_KNOWN_CHECKSUMMED_TYPES",
+    "\a\bIterable\024ChecksumAddressDict(\001)\v__getitem__\bKeyError\004args\nexceptions",
+    "\a\v__setitem__\0020x\017collections.abc\bOptional\aTypeVar\005Union\boverload",
+    "\004\nmypyc_attr\017mypy_extensions\rchecksum_dict\024checksum_dict__mypyc",
+    "\004\b__file__\026.cpython-313-x86_64-linux-gnu.so\024checksum_dict._utils\020attempt_checksum",
+    "\a\001T\006_SeedT\004dict\v__prepare__\023ChecksumAddressDict\b__init__\b__repr__",
+    "\003\023_getitem_nochecksum\023_setitem_nochecksum\017__annotations__",
+    "\004\026mypyc filler docstring\a__doc__\022checksum_dict.base\fnative_class",
+    "\005\vdefaultdict\v__missing__\017default_factory\vcollections\bCallable",
+    "\003\vDefaultDict\023DefaultChecksumDict\025checksum_dict.default",
     "",
 };
             const char * const CPyLit_Bytes[] = {
@@ -5158,9 +5201,9 @@ CPyL54: ;
             const double CPyLit_Float[] = {0};
             const double CPyLit_Complex[] = {0};
             const int CPyLit_Tuple[] = {
-    14, 4, 17, 18, 19, 20, 3, 22, 22, 22, 1, 74, 1, 25, 1, 28, 4, 38,
-    39, 20, 40, 1, 41, 1, 34, 1, 44, 1, 50, 1, 64, 1, 65, 3, 69, 70, 38,
-    3, 55, 51, 52
+    15, 3, 17, 18, 19, 3, 21, 21, 21, 1, 75, 1, 24, 2, 26, 27, 1, 30, 4,
+    40, 41, 42, 43, 1, 44, 1, 36, 1, 27, 1, 51, 1, 65, 1, 66, 3, 70, 71,
+    40, 3, 56, 52, 53
 };
             const int CPyLit_FrozenSet[] = {2, 2, 11, 12, 3, 13, 14, 15};
             CPyModule *CPyModule_checksum_dict____utils__internal = NULL;
@@ -5170,6 +5213,7 @@ CPyL54: ;
             CPyModule *CPyModule_typing;
             CPyModule *CPyModule_cchecksum;
             CPyModule *CPyModule_eth_typing;
+            CPyModule *CPyModule_checksum_dict____typing;
             int CPyExec_checksum_dict____utils(PyObject *module);
             PyObject *CPyInit_checksum_dict____utils(void);
             PyObject *CPyInitOnly_checksum_dict____utils(void);
@@ -5179,7 +5223,6 @@ CPyL54: ;
             CPyModule *CPyModule_collections___abc;
             CPyModule *CPyModule_mypy_extensions;
             CPyModule *CPyModule_checksum_dict;
-            CPyModule *CPyModule_checksum_dict____typing;
             int CPyExec_checksum_dict___base(PyObject *module);
             PyObject *CPyInit_checksum_dict___base(void);
             PyObject *CPyInitOnly_checksum_dict___base(void);

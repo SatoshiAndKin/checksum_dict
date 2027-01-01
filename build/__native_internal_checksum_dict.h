@@ -6,7 +6,7 @@
 
 int CPyGlobalsInit(void);
 
-extern PyObject *CPyStatics[89];
+extern PyObject *CPyStatics[91];
 extern const char * const CPyLit_Str[];
 extern const char * const CPyLit_Bytes[];
 extern const char * const CPyLit_Int[];
@@ -21,6 +21,7 @@ extern CPyModule *CPyModule_builtins;
 extern CPyModule *CPyModule_typing;
 extern CPyModule *CPyModule_cchecksum;
 extern CPyModule *CPyModule_eth_typing;
+extern CPyModule *CPyModule_checksum_dict____typing;
 extern int CPyExec_checksum_dict____utils(PyObject *module);
 extern PyObject *CPyInit_checksum_dict____utils(void);
 extern PyObject *CPyInitOnly_checksum_dict____utils(void);
@@ -30,7 +31,6 @@ extern PyObject *CPyStatic_base___globals;
 extern CPyModule *CPyModule_collections___abc;
 extern CPyModule *CPyModule_mypy_extensions;
 extern CPyModule *CPyModule_checksum_dict;
-extern CPyModule *CPyModule_checksum_dict____typing;
 extern int CPyExec_checksum_dict___base(PyObject *module);
 extern PyObject *CPyInit_checksum_dict___base(void);
 extern PyObject *CPyInitOnly_checksum_dict___base(void);

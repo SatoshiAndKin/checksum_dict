@@ -131,4 +131,5 @@ def test_default_factory_uses_existing_checksum_key():
     dcd = DefaultChecksumDict(factory)
     assert dcd["0xb47e3cd837ddf8e4c57f05d70ab865de6e193bbb"] == 42
     assert dcd["0xB47E3CD837DDF8E4C57F05D70AB865DE6E193BBB"] == 42
+    assert dcd[bytes.fromhex("b47e3cd837ddf8e4c57f05d70ab865de6e193bbb")] == 42
     assert len(calls) == 1
