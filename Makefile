@@ -22,8 +22,8 @@ mypyc:
 	mypyc checksum_dict/_utils.py checksum_dict/base.py checksum_dict/default.py --strict --pretty --disable-error-code unused-ignore --disable-error-code import-not-found --install-types 
 
 dev-deps: venv
-	$(PIP) install -r requirements-dev.txt
+	$(PIP) install -r requirements-dev.txt .
 
 test: dev-deps
 	$(PIP) check
-	PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 $(PYTHON) -m pytest
+	PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 $(VENV)/bin/pytest

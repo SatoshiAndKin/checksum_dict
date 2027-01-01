@@ -13,7 +13,9 @@ T = TypeVar("T")
 _SeedT = Union[dict[AnyAddressOrContract, T], Iterable[tuple[AnyAddressOrContract, T]]]
 
 
-@mypyc_attr(allow_interpreted_subclasses=True)
+# Compile the methods, but let CPython lay out dict subclasses so that
+# DefaultChecksumDict can safely share the defaultdict layout.
+@mypyc_attr(native_class=False)
 class ChecksumAddressDict(dict[ChecksumAddress, T]):
     """
     A dictionary that maps Ethereum addresses to objects, automatically checksumming

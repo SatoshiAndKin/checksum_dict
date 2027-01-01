@@ -5,10 +5,11 @@ from typing import Callable, DefaultDict, Optional
 from eth_typing import ChecksumAddress  # type: ignore [import-not-found]
 from mypy_extensions import mypyc_attr
 
+from checksum_dict._utils import attempt_checksum
 from checksum_dict.base import ChecksumAddressDict, T, _SeedT
 
 
-@mypyc_attr(allow_interpreted_subclasses=True)
+@mypyc_attr(native_class=False)
 class DefaultChecksumDict(DefaultDict[ChecksumAddress, T], ChecksumAddressDict[T]):
     """
     A defaultdict that maps Ethereum addresses to objects.
@@ -50,6 +51,13 @@ class DefaultChecksumDict(DefaultDict[ChecksumAddress, T], ChecksumAddressDict[T
         elif isinstance(seed, Iterable):
             for key, value in seed:
                 self[key] = value  # type: ignore [assignment]
+
+    def __missing__(self, key: ChecksumAddress) -> T:
+        # dict.__getitem__ may call this with an unchecked key.
+        normalized = attempt_checksum(key)
+        if normalized in self:
+            return dict.__getitem__(self, normalized)
+        return defaultdict.__missing__(self, normalized)
 
     def _getitem_nochecksum(self, key: ChecksumAddress) -> T:
         """

@@ -1,17 +1,10 @@
-import os
-import sys
+from importlib.machinery import ExtensionFileLoader
 
-import brownie
-from brownie import network
-from dotenv import load_dotenv
+import checksum_dict._utils
+import checksum_dict.base
+import checksum_dict.default
 
-if "CI" not in os.environ:
-    # running locally (not in github actions)
-    load_dotenv()
 
-sys.path.insert(0, os.path.abspath("."))
-
-brownie._CONFIG.settings["autofetch_sources"] = True
-
-if not network.is_connected():
-    network.connect(os.getenv("PYTEST_NETWORK"))
+for module in (checksum_dict._utils, checksum_dict.base, checksum_dict.default):
+    if not isinstance(module.__spec__.loader, ExtensionFileLoader):
+        raise RuntimeError(f"Tests require a compiled {module.__name__} module")
