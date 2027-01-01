@@ -5184,12 +5184,12 @@ CPyL55: ;
     "\a\bIterable\024ChecksumAddressDict(\001)\v__getitem__\bKeyError\004args\nexceptions",
     "\a\v__setitem__\0020x\017collections.abc\bOptional\aTypeVar\005Union\boverload",
     "\004\nmypyc_attr\017mypy_extensions\rchecksum_dict\024checksum_dict__mypyc",
-    "\004\b__file__\026.cpython-313-x86_64-linux-gnu.so\024checksum_dict._utils\020attempt_checksum",
-    "\a\001T\006_SeedT\004dict\v__prepare__\023ChecksumAddressDict\b__init__\b__repr__",
-    "\003\023_getitem_nochecksum\023_setitem_nochecksum\017__annotations__",
-    "\004\026mypyc filler docstring\a__doc__\022checksum_dict.base\fnative_class",
-    "\005\vdefaultdict\v__missing__\017default_factory\vcollections\bCallable",
-    "\003\vDefaultDict\023DefaultChecksumDict\025checksum_dict.default",
+    "\003\b__file__ .cpython-313-x86_64-linux-gnu.so\024checksum_dict._utils",
+    "\006\020attempt_checksum\001T\006_SeedT\004dict\v__prepare__\023ChecksumAddressDict",
+    "\004\b__init__\b__repr__\023_getitem_nochecksum\023_setitem_nochecksum",
+    "\004\017__annotations__\026mypyc filler docstring\a__doc__\022checksum_dict.base",
+    "\005\fnative_class\vdefaultdict\v__missing__\017default_factory\vcollections",
+    "\004\bCallable\vDefaultDict\023DefaultChecksumDict\025checksum_dict.default",
     "",
 };
             const char * const CPyLit_Bytes[] = {
