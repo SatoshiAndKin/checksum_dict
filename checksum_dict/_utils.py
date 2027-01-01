@@ -4,37 +4,32 @@ The following code was ripped out of eth-brownie on 2022-Aug-06.
 A big thanks to the many maintainers and contributors for their valuable work!
 """
 
-from typing import TYPE_CHECKING, Any, Final, Union
+from typing import Any, Final, cast
 
 import cchecksum
 from eth_typing import ChecksumAddress
 
-if TYPE_CHECKING:
-    from brownie import Contract
-    from y import ERC20
+from checksum_dict._typing import Addressed, AnyAddressOrContract
 
 
-# I do this hacky thing to help out mypyc.
-# If I try to conditionally define `Contract` and `ERC20` the compiler fails.
-# So I do this instead.
 _KNOWN_CHECKSUMMED_TYPES: Final[dict[type[Any], bool]] = {}
 
 # must not be Final so it can be redefined with lru cache in ypricemagic
 to_checksum_address = cchecksum.to_checksum_address
 
 
-def attempt_checksum(value: Union[str, bytes, "Contract", "ERC20"]) -> ChecksumAddress:
+def attempt_checksum(value: AnyAddressOrContract) -> ChecksumAddress:
     # sourcery skip: merge-duplicate-blocks
     if isinstance(value, str):
         return checksum_or_raise(value)
     elif (valtype := type(value)) is bytes:  # only actual bytes type, mypyc will optimize this
-        return checksum_or_raise(value.hex())
+        return checksum_or_raise(value.hex())  # type: ignore [union-attr]
     elif _type_has_checksum_addr(valtype):
-        return value.address  # type: ignore [union-attr, return-value]
+        return cast(Addressed, value).address
     elif hasattr(valtype, "address"):
-        return checksum_or_raise(value.address)  # type: ignore [union-attr]
+        return checksum_or_raise(cast(Addressed, value).address)
     else:  # other bytes types, mypyc will not optimize this
-        return checksum_or_raise(value.hex())
+        return checksum_or_raise(value.hex())  # type: ignore [union-attr]
 
 
 def checksum_or_raise(string: str) -> ChecksumAddress:

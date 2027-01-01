@@ -1,5 +1,6 @@
 import pytest
-from brownie import Contract
+from brownie import Contract, web3
+from hexbytes import HexBytes
 
 from checksum_dict import ChecksumAddressDict
 
@@ -33,11 +34,6 @@ def test_checksum_address_dict_init(seed, expected):
         ("0xb47e3cd837ddf8e4c57f05d70ab865de6e193bbb", True, True),  # id: set-and-get-lowercase
         ("0xB47E3CD837DDF8E4C57F05D70AB865DE6E193BBB", False, False),  # id: set-and-get-uppercase
         ("0xb47e3cd837ddf8e4c57f05d70ab865de6e193bbb", 123, 123),  # id: set-and-get-checksummed
-        (
-            Contract("0xb47e3cd837ddf8e4c57f05d70ab865de6e193bbb"),
-            123,
-            123,
-        ),  # id: set-and-get-contract
     ],
 )
 def test_checksum_address_dict_set_and_get(key, value, expected):
@@ -47,6 +43,18 @@ def test_checksum_address_dict_set_and_get(key, value, expected):
 
     # Assert
     assert cad[key] == expected
+
+
+def test_checksum_address_dict_set_and_get_contract(monkeypatch):
+    address = "0xb47e3cd837ddf8e4c57f05d70ab865de6e193bbb"
+    monkeypatch.setattr(web3.eth, "get_code", lambda address: HexBytes("0x6000"))
+    contract = Contract.from_abi("Fixture", address, [], persist=False)
+    cad = ChecksumAddressDict()
+
+    cad[contract] = 123
+
+    assert cad[contract] == 123
+    assert list(cad) == [contract.address]
 
 
 @pytest.mark.parametrize(
@@ -92,7 +100,7 @@ def test_checksum_address_dict_set_and_get_nochecksum(key, value):
             True,
             ValueError,
         ),  # id: set-nochecksum-invalid-address-length
-        (123, True, ValueError),  # id: set-nochecksum-invalid-address-type
+        (123, True, TypeError),  # id: set-nochecksum-invalid-address-type
     ],
 )
 def test_checksum_address_dict_set_nochecksum_error(key, value, expected_error):
@@ -100,7 +108,7 @@ def test_checksum_address_dict_set_nochecksum_error(key, value, expected_error):
     cad = ChecksumAddressDict()
 
     # Act & Assert
-    with pytest.raises((expected_error, AttributeError)):
+    with pytest.raises(expected_error):
         cad._setitem_nochecksum(key, value)
 
 

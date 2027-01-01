@@ -32,11 +32,55 @@ typedef struct tuple_T2OO {
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
-} checksum_dict___base___ChecksumAddressDictObject;
+    vectorcallfunc vectorcall;
+} checksum_dict___base_____init___3_ChecksumAddressDict_objObject;
 
 typedef struct {
     PyObject_HEAD
     CPyVTableItem *vtable;
-} checksum_dict___default___DefaultChecksumDictObject;
+    vectorcallfunc vectorcall;
+} checksum_dict___base_____repr___3_ChecksumAddressDict_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} checksum_dict___base_____getitem___3_ChecksumAddressDict_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} checksum_dict___base_____setitem___3_ChecksumAddressDict_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} checksum_dict___base____getitem_nochecksum_ChecksumAddressDict_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} checksum_dict___base____setitem_nochecksum_ChecksumAddressDict_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} checksum_dict___default_____init___3_DefaultChecksumDict_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} checksum_dict___default_____missing___3_DefaultChecksumDict_objObject;
+
+typedef struct {
+    PyObject_HEAD
+    CPyVTableItem *vtable;
+    vectorcallfunc vectorcall;
+} checksum_dict___default____getitem_nochecksum_DefaultChecksumDict_objObject;
 
 #endif

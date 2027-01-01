@@ -119,3 +119,17 @@ def test_subclass_dict_items():
 
     # Assert
     assert list(items) == [("0xb47e3cd837dDF8e4c57F05d70Ab865de6e193BBB", 1)]
+
+
+def test_default_factory_uses_existing_checksum_key():
+    calls = []
+
+    def factory():
+        calls.append(True)
+        return 42
+
+    dcd = DefaultChecksumDict(factory)
+    assert dcd["0xb47e3cd837ddf8e4c57f05d70ab865de6e193bbb"] == 42
+    assert dcd["0xB47E3CD837DDF8E4C57F05D70AB865DE6E193BBB"] == 42
+    assert dcd[bytes.fromhex("b47e3cd837ddf8e4c57f05d70ab865de6e193bbb")] == 42
+    assert len(calls) == 1
